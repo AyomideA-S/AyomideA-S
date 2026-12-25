@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="60" viewBox="0 0 700 60" fill="none" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    
+    
+    
+    <clipPath id="clip-0">
+      <rect class="clip-rect-0" x="16.0" y="15.7" width="531.0" height="33.0" />
+    </clipPath>
+    
+
+    <clipPath id="clip-1">
+      <rect class="clip-rect-1" x="16.0" y="15.7" width="333.0" height="33.0" />
+    </clipPath>
+    
+
+    <clipPath id="clip-2">
+      <rect class="clip-rect-2" x="16.0" y="15.7" width="570.6" height="33.0" />
+    </clipPath>
+    
+    <style>
+      
+      
+      /* Base styles */
+      text {
+        user-select: none;
+        white-space: pre;
+      }
+      
+      
+    @keyframes clip-line-0 {
+      0% { transform: scaleX(0); }
+      
+      0.000% { transform: scaleX(0); animation-timing-function: steps(40, end); }
+      14.538% { transform: scaleX(1); animation-timing-function: linear; }
+      23.884% { transform: scaleX(1); animation-timing-function: steps(40, end); }
+      34.268% { transform: scaleX(0); animation-timing-function: linear; }
+      35.826% { transform: scaleX(0); }
+      100% { transform: scaleX(0); }
+    }
+    .clip-rect-0 {
+      transform-origin: 0px 0px;
+      transform: scaleX(0);
+      animation: clip-line-0 19.26s infinite;
+    }
+    
+      @keyframes cursor-line-0 {
+        0% { opacity: 0; transform: translateX(0); }
+        
+        0.000% { opacity: 1; transform: translateX(0); animation-timing-function: steps(40, end); }
+        14.538% { opacity: 1; transform: translateX(531.0px); animation-timing-function: linear; }
+        23.884% { opacity: 1; transform: translateX(531.0px); animation-timing-function: steps(40, end); }
+        34.268% { opacity: 1; transform: translateX(0); animation-timing-function: linear; }
+        35.826% { opacity: 0; transform: translateX(0); }
+        100% { opacity: 0; transform: translateX(0); }
+      }
+      .cursor-rect-0 {
+        opacity: 0;
+        transform: translateX(0);
+        animation: cursor-line-0 19.26s infinite, cursor-blink-anim 0.8s infinite step-end;
+      }
+      
+    @keyframes clip-line-1 {
+      0% { transform: scaleX(0); }
+      35.825% { transform: scaleX(0); }
+      35.826% { transform: scaleX(0); animation-timing-function: steps(25, end); }
+      44.912% { transform: scaleX(1); animation-timing-function: linear; }
+      54.258% { transform: scaleX(1); animation-timing-function: steps(25, end); }
+      60.748% { transform: scaleX(0); animation-timing-function: linear; }
+      62.305% { transform: scaleX(0); }
+      100% { transform: scaleX(0); }
+    }
+    .clip-rect-1 {
+      transform-origin: 0px 0px;
+      transform: scaleX(0);
+      animation: clip-line-1 19.26s infinite;
+    }
+    
+      @keyframes cursor-line-1 {
+        0% { opacity: 0; transform: translateX(0); }
+        35.825% { opacity: 0; transform: translateX(0); }
+        35.826% { opacity: 1; transform: translateX(0); animation-timing-function: steps(25, end); }
+        44.912% { opacity: 1; transform: translateX(333.0px); animation-timing-function: linear; }
+        54.258% { opacity: 1; transform: translateX(333.0px); animation-timing-function: steps(25, end); }
+        60.748% { opacity: 1; transform: translateX(0); animation-timing-function: linear; }
+        62.305% { opacity: 0; transform: translateX(0); }
+        100% { opacity: 0; transform: translateX(0); }
+      }
+      .cursor-rect-1 {
+        opacity: 0;
+        transform: translateX(0);
+        animation: cursor-line-1 19.26s infinite, cursor-blink-anim 0.8s infinite step-end;
+      }
+      
+    @keyframes clip-line-2 {
+      0% { transform: scaleX(0); }
+      62.304% { transform: scaleX(0); }
+      62.305% { transform: scaleX(0); animation-timing-function: steps(43, end); }
+      77.934% { transform: scaleX(1); animation-timing-function: linear; }
+      87.279% { transform: scaleX(1); animation-timing-function: steps(43, end); }
+      98.442% { transform: scaleX(0); animation-timing-function: linear; }
+      100.000% { transform: scaleX(0); }
+      100% { transform: scaleX(0); }
+    }
+    .clip-rect-2 {
+      transform-origin: 0px 0px;
+      transform: scaleX(0);
+      animation: clip-line-2 19.26s infinite;
+    }
+    
+      @keyframes cursor-line-2 {
+        0% { opacity: 0; transform: translateX(0); }
+        62.304% { opacity: 0; transform: translateX(0); }
+        62.305% { opacity: 1; transform: translateX(0); animation-timing-function: steps(43, end); }
+        77.934% { opacity: 1; transform: translateX(570.6px); animation-timing-function: linear; }
+        87.279% { opacity: 1; transform: translateX(570.6px); animation-timing-function: steps(43, end); }
+        98.442% { opacity: 1; transform: translateX(0); animation-timing-function: linear; }
+        100.000% { opacity: 0; transform: translateX(0); }
+        100% { opacity: 0; transform: translateX(0); }
+      }
+      .cursor-rect-2 {
+        opacity: 0;
+        transform: translateX(0);
+        animation: cursor-line-2 19.26s infinite, cursor-blink-anim 0.8s infinite step-end;
+      }
+      
+    @keyframes cursor-blink-anim {
+      0%, 100% { fill: #36bcf7; }
+      50% { fill: transparent; }
+    }
+    
+    </style>
+  </defs>
+
+  
+  
+  
+      <!-- Line 0 -->
+      <g clip-path="url(#clip-0)">
+        <text x="16" y="37.7" 
+              fill="#36bcf7" 
+              font-family="'monospace', monospace" 
+              font-size="22" 
+              font-weight="400" 
+              letter-spacing="0" 
+              text-anchor="start"
+              
+        >Head and neck by day, terminals by night</text>
+      </g>
+      
+      <rect class="cursor-rect-0" 
+            x="16" y="16.800000000000004" 
+            width="2" height="25.299999999999997" 
+            fill="#36bcf7"
+            
+      />
+      
+
+      <!-- Line 1 -->
+      <g clip-path="url(#clip-1)">
+        <text x="16" y="37.7" 
+              fill="#36bcf7" 
+              font-family="'monospace', monospace" 
+              font-size="22" 
+              font-weight="400" 
+              letter-spacing="0" 
+              text-anchor="start"
+              
+        >Health, data and security</text>
+      </g>
+      
+      <rect class="cursor-rect-1" 
+            x="16" y="16.800000000000004" 
+            width="2" height="25.299999999999997" 
+            fill="#36bcf7"
+            
+      />
+      
+
+      <!-- Line 2 -->
+      <g clip-path="url(#clip-2)">
+        <text x="16" y="37.7" 
+              fill="#36bcf7" 
+              font-family="'monospace', monospace" 
+              font-size="22" 
+              font-weight="400" 
+              letter-spacing="0" 
+              text-anchor="start"
+              
+        >Building a digital twin of human physiology</text>
+      </g>
+      
+      <rect class="cursor-rect-2" 
+            x="16" y="16.800000000000004" 
+            width="2" height="25.299999999999997" 
+            fill="#36bcf7"
+            
+      />
+      
+  
+  <g opacity="0.3">
+    <text x="690" y="50" fill="#888888" font-family="system-ui, sans-serif" font-size="9" text-anchor="end">made with DhanushNehru/ScribeSVG</text>
+  </g>
+  
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyZWMyNDU2Yi01NGIxLTQwZmEtYjM0YS1lZDEyOTBiMWVhMDIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEo3TLI4M7dmhEHoQy3OR/4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkZTY0OGRjOC0xMGMzLTQ1ZmEtYTJkZi0zNGRiOWFiMTBhNjRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo75cVM/knkubQsJNfmB27EwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggGLOJAeGDKPJygDB1YMHc0NQ3aiamgIDbCg5yvq7/VKKkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGFh1H1TanWhkh4r7LsbLZ8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIE8FElk42/OQZuwK9B/MSuzQqJsQPy7yGDssC3pNMZfhZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRwNZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjJlYzI0NTZiLTU0YjEtNDBmYS1iMzRhLWVkMTI5MGIxZWEwMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjhhOTdmMmQ1LWRkYWYtNGQwOC1hNzFkLTFmODFmNWNmMjhhN3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAYs4kB4YMo8nKAMHVgwdzQ1DdqJqaAgNsKDnK+rv9UoqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgghtktXevWMQGQsK2n06SUFl+A5Ejw76AvNAYgewwUuciiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggwJ03h0+yYVzG4zFrGTr/bWtePJe80h4hpoGSkKqn/9R0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBC2WnWO0Tal/Zo++LW7mo21Q3jdO8B9Au2HjROwEe1QuQzeCD9BFCQ6dXv+hDg25HUb3FARrWuRzQ9YteMv9qQ=</c2pa:manifest></metadata></svg>
